@@ -1,0 +1,30 @@
+{
+  "name": "company-public",
+  "owner": {
+    "name": "brnd-corp",
+    "url": "https://github.com/brnd-corp"
+  },
+  "metadata": {
+    "description": "BRND 공개 Claude Code 플러그인 모음"
+  },
+  "plugins": [
+    {
+      "name": "x-viral",
+      "source": {
+        "source": "github",
+        "repo": "brnd-corp/x-viral"
+      },
+      "description": "북미(US) X 바이럴 초안 작성기. 정의 → 계정 → 리서치 → 작성 → 학습 5단계, 게시는 사람이 직접.",
+      "version": "2.0.0",
+      "homepage": "https://github.com/brnd-corp/x-viral",
+      "license": "UNLICENSED",
+      "keywords": [
+        "x",
+        "twitter",
+        "viral",
+        "copywriting",
+        "claude-code"
+      ]
+    }
+  ]
+}
