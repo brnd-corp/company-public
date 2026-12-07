@@ -1,0 +1,3 @@
+[submodule "x-viral"]
+	path = x-viral
+	url = https://github.com/brnd-corp/x-viral.git
